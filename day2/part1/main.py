@@ -1,5 +1,3 @@
-pattern = "roygbv"
-
 commands = open("input.txt").readline().strip()
 
 colors = {}
